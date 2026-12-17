@@ -1,0 +1,130 @@
+﻿namespace PassByValueDemo
+{
+    partial class Form1
+    {
+        private Label labelOriginalValue;
+        private TextBox textBoxOriginalValue;
+        private Label labelModifyingValue;
+        private Label labelModifyingValueContent;
+        private Label labelModifiedValue;
+        private Label labelModifiedValueContent;
+        private Button buttonStart;
+
+        /// <summary>
+        ///  Required designer variable.
+        /// </summary>
+        private System.ComponentModel.IContainer components = null;
+
+        /// <summary>
+        ///  Clean up any resources being used.
+        /// </summary>
+        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+            {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        #region Windows Form Designer generated code
+
+        /// <summary>
+        ///  Required method for Designer support - do not modify
+        ///  the contents of this method with the code editor.
+        /// </summary>
+        private void InitializeComponent()
+        {
+            this.components = new System.ComponentModel.Container();
+            this.labelOriginalValue = new Label();
+            this.textBoxOriginalValue = new TextBox();
+            this.labelModifyingValue = new Label();
+            this.labelModifyingValueContent = new Label();
+            this.labelModifiedValue = new Label();
+            this.labelModifiedValueContent = new Label();
+            this.buttonStart = new Button();
+            this.SuspendLayout();
+            // 
+            // labelOriginalValue
+            // 
+            this.labelOriginalValue.AutoSize = true;
+            this.labelOriginalValue.Location = new Point(50, 45);
+            this.labelOriginalValue.Name = "labelOriginalValue";
+            this.labelOriginalValue.Size = new Size(87, 19);
+            this.labelOriginalValue.TabIndex = 0;
+            this.labelOriginalValue.Text = "原本的值：";
+            // 
+            // textBoxOriginalValue
+            // 
+            this.textBoxOriginalValue.Location = new Point(170, 42);
+            this.textBoxOriginalValue.Name = "textBoxOriginalValue";
+            this.textBoxOriginalValue.Size = new Size(250, 27);
+            this.textBoxOriginalValue.TabIndex = 1;
+            // 
+            // labelModifyingValue
+            // 
+            this.labelModifyingValue.AutoSize = true;
+            this.labelModifyingValue.Location = new Point(50, 105);
+            this.labelModifyingValue.Name = "labelModifyingValue";
+            this.labelModifyingValue.Size = new Size(87, 19);
+            this.labelModifyingValue.TabIndex = 2;
+            this.labelModifyingValue.Text = "修改中的值";
+            // 
+            // labelModifyingValueContent
+            // 
+            this.labelModifyingValueContent.AutoSize = true;
+            this.labelModifyingValueContent.Location = new Point(170, 105);
+            this.labelModifyingValueContent.Name = "labelModifyingValueContent";
+            this.labelModifyingValueContent.Size = new Size(69, 19);
+            this.labelModifyingValueContent.TabIndex = 3;
+            this.labelModifyingValueContent.Text = "尚未修改";
+            // 
+            // labelModifiedValue
+            // 
+            this.labelModifiedValue.AutoSize = true;
+            this.labelModifiedValue.Location = new Point(50, 165);
+            this.labelModifiedValue.Name = "labelModifiedValue";
+            this.labelModifiedValue.Size = new Size(103, 19);
+            this.labelModifiedValue.TabIndex = 4;
+            this.labelModifiedValue.Text = "修改過後的值：";
+            // 
+            // labelModifiedValueContent
+            // 
+            this.labelModifiedValueContent.AutoSize = true;
+            this.labelModifiedValueContent.Location = new Point(170, 165);
+            this.labelModifiedValueContent.Name = "labelModifiedValueContent";
+            this.labelModifiedValueContent.Size = new Size(69, 19);
+            this.labelModifiedValueContent.TabIndex = 5;
+            this.labelModifiedValueContent.Text = "尚未修改";
+            // 
+            // buttonStart
+            // 
+            this.buttonStart.Location = new Point(170, 220);
+            this.buttonStart.Name = "buttonStart";
+            this.buttonStart.Size = new Size(100, 35);
+            this.buttonStart.TabIndex = 6;
+            this.buttonStart.Text = "開始";
+            this.buttonStart.UseVisualStyleBackColor = true;
+            // 
+            // Form1
+            // 
+            this.AutoScaleDimensions = new SizeF(7F, 17F);
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.ClientSize = new Size(500, 300);
+            this.Controls.Add(this.buttonStart);
+            this.Controls.Add(this.labelModifiedValueContent);
+            this.Controls.Add(this.labelModifiedValue);
+            this.Controls.Add(this.labelModifyingValueContent);
+            this.Controls.Add(this.labelModifyingValue);
+            this.Controls.Add(this.textBoxOriginalValue);
+            this.Controls.Add(this.labelOriginalValue);
+            this.Name = "Form1";
+            this.Text = "傳值示範";
+            this.ResumeLayout(false);
+            this.PerformLayout();
+        }
+
+        #endregion
+    }
+}
