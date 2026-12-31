@@ -1,0 +1,77 @@
+﻿namespace PrintShop
+{
+    partial class Form1
+    {
+        private void InitializeComponent()
+        {
+            label1 = new System.Windows.Forms.Label();
+            groupBoxPrintType = new System.Windows.Forms.GroupBox();
+            radioButtonColor = new System.Windows.Forms.RadioButton();
+            radioButtonBlackWhite = new System.Windows.Forms.RadioButton();
+            groupBoxPrintType.SuspendLayout();
+            SuspendLayout();
+            // 
+            // label1
+            // 
+            label1.AutoSize = true;
+            label1.Location = new System.Drawing.Point(0, 0);
+            label1.Name = "label1";
+            label1.Size = new System.Drawing.Size(61, 23);
+            label1.TabIndex = 0;
+            label1.Text = "label1";
+            // 
+            // groupBoxPrintType
+            // 
+            groupBoxPrintType.Controls.Add(radioButtonColor);
+            groupBoxPrintType.Controls.Add(radioButtonBlackWhite);
+            groupBoxPrintType.Location = new System.Drawing.Point(30, 40);
+            groupBoxPrintType.Name = "groupBoxPrintType";
+            groupBoxPrintType.Size = new System.Drawing.Size(220, 120);
+            groupBoxPrintType.TabIndex = 1;
+            groupBoxPrintType.TabStop = false;
+            groupBoxPrintType.Text = "列印類型";
+            groupBoxPrintType.Enter += groupBoxPrintType_Enter;
+            // 
+            // radioButtonColor
+            // 
+            radioButtonColor.AutoSize = true;
+            radioButtonColor.Location = new System.Drawing.Point(20, 75);
+            radioButtonColor.Name = "radioButtonColor";
+            radioButtonColor.Size = new System.Drawing.Size(71, 27);
+            radioButtonColor.TabIndex = 1;
+            radioButtonColor.Text = "彩色";
+            radioButtonColor.UseVisualStyleBackColor = true;
+            // 
+            // radioButtonBlackWhite
+            // 
+            radioButtonBlackWhite.AutoSize = true;
+            radioButtonBlackWhite.Checked = true;
+            radioButtonBlackWhite.Location = new System.Drawing.Point(20, 35);
+            radioButtonBlackWhite.Name = "radioButtonBlackWhite";
+            radioButtonBlackWhite.Size = new System.Drawing.Size(71, 27);
+            radioButtonBlackWhite.TabIndex = 0;
+            radioButtonBlackWhite.TabStop = true;
+            radioButtonBlackWhite.Text = "黑白";
+            radioButtonBlackWhite.UseVisualStyleBackColor = true;
+            // 
+            // Form1
+            // 
+            AutoScaleDimensions = new System.Drawing.SizeF(11F, 23F);
+            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            ClientSize = new System.Drawing.Size(1257, 690);
+            Controls.Add(groupBoxPrintType);
+            Controls.Add(label1);
+            Margin = new System.Windows.Forms.Padding(5);
+            Name = "Form1";
+            Text = "Form1";
+            groupBoxPrintType.ResumeLayout(false);
+            groupBoxPrintType.PerformLayout();
+            ResumeLayout(false);
+            PerformLayout();
+        }
+        private System.Windows.Forms.Label label1;
+        private System.Windows.Forms.GroupBox groupBoxPrintType;
+        private System.Windows.Forms.RadioButton radioButtonBlackWhite;
+        private System.Windows.Forms.RadioButton radioButtonColor;
+    }
+}

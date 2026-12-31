@@ -1,0 +1,154 @@
+﻿namespace PrintShop
+{
+    partial class Form1
+    {
+        private void InitializeComponent()
+        {
+            pageCountLabel = new System.Windows.Forms.Label();
+            pageCountTextBox = new System.Windows.Forms.TextBox();
+            printTypeGroupBox = new System.Windows.Forms.GroupBox();
+            colorRadioButton = new System.Windows.Forms.RadioButton();
+            blackWhiteRadioButton = new System.Windows.Forms.RadioButton();
+            bindingCheckBox = new System.Windows.Forms.CheckBox();
+            calculateButton = new System.Windows.Forms.Button();
+            clearButton = new System.Windows.Forms.Button();
+            errorLabel = new System.Windows.Forms.Label();
+            pagePriceLabel = new System.Windows.Forms.Label();
+            bindingFeeLabel = new System.Windows.Forms.Label();
+            totalLabel = new System.Windows.Forms.Label();
+            pagePriceResultLabel = new System.Windows.Forms.Label();
+            bindingFeeResultLabel = new System.Windows.Forms.Label();
+            totalResultLabel = new System.Windows.Forms.Label();
+            printTypeGroupBox.SuspendLayout();
+            SuspendLayout();
+            // 
+            // pageCountLabel
+            // 
+            pageCountLabel.AutoSize = true;
+            pageCountLabel.Location = new System.Drawing.Point(35, 35);
+            pageCountLabel.Text = "張數：";
+            // 
+            // pageCountTextBox
+            // 
+            pageCountTextBox.Location = new System.Drawing.Point(100, 31);
+            pageCountTextBox.Size = new System.Drawing.Size(160, 31);
+            // 
+            // printTypeGroupBox
+            // 
+            printTypeGroupBox.Controls.Add(colorRadioButton);
+            printTypeGroupBox.Controls.Add(blackWhiteRadioButton);
+            printTypeGroupBox.Location = new System.Drawing.Point(35, 85);
+            printTypeGroupBox.Size = new System.Drawing.Size(225, 105);
+            printTypeGroupBox.Text = "列印類型";
+            // 
+            // blackWhiteRadioButton
+            // 
+            blackWhiteRadioButton.AutoSize = true;
+            blackWhiteRadioButton.Checked = true;
+            blackWhiteRadioButton.Location = new System.Drawing.Point(20, 32);
+            blackWhiteRadioButton.Size = new System.Drawing.Size(69, 23);
+            blackWhiteRadioButton.TabStop = true;
+            blackWhiteRadioButton.Text = "黑白";
+            blackWhiteRadioButton.UseVisualStyleBackColor = true;
+            // 
+            // colorRadioButton
+            // 
+            colorRadioButton.AutoSize = true;
+            colorRadioButton.Location = new System.Drawing.Point(20, 68);
+            colorRadioButton.Size = new System.Drawing.Size(69, 23);
+            colorRadioButton.Text = "彩色";
+            colorRadioButton.UseVisualStyleBackColor = true;
+            // 
+            // bindingCheckBox
+            // 
+            bindingCheckBox.AutoSize = true;
+            bindingCheckBox.Location = new System.Drawing.Point(35, 215);
+            bindingCheckBox.Text = "裝訂";
+            bindingCheckBox.UseVisualStyleBackColor = true;
+            // 
+            // calculateButton
+            // 
+            calculateButton.Location = new System.Drawing.Point(35, 260);
+            calculateButton.Size = new System.Drawing.Size(100, 35);
+            calculateButton.Text = "試算";
+            calculateButton.UseVisualStyleBackColor = true;
+            calculateButton.Click += calculateButton_Click;
+            // 
+            // clearButton
+            // 
+            clearButton.Location = new System.Drawing.Point(150, 260);
+            clearButton.Size = new System.Drawing.Size(100, 35);
+            clearButton.Text = "清除";
+            clearButton.UseVisualStyleBackColor = true;
+            clearButton.Click += clearButton_Click;
+            // 
+            // errorLabel
+            // 
+            errorLabel.AutoSize = true;
+            errorLabel.ForeColor = System.Drawing.Color.Red;
+            errorLabel.Location = new System.Drawing.Point(35, 315);
+            // 
+            // result labels
+            // 
+            pagePriceLabel.AutoSize = true;
+            pagePriceLabel.Location = new System.Drawing.Point(35, 370);
+            pagePriceLabel.Text = "每張單價：";
+            pagePriceResultLabel.AutoSize = true;
+            pagePriceResultLabel.Location = new System.Drawing.Point(155, 370);
+            pagePriceResultLabel.Text = "—";
+            bindingFeeLabel.AutoSize = true;
+            bindingFeeLabel.Location = new System.Drawing.Point(35, 410);
+            bindingFeeLabel.Text = "裝訂費：";
+            bindingFeeResultLabel.AutoSize = true;
+            bindingFeeResultLabel.Location = new System.Drawing.Point(155, 410);
+            bindingFeeResultLabel.Text = "—";
+            totalLabel.AutoSize = true;
+            totalLabel.Location = new System.Drawing.Point(35, 450);
+            totalLabel.Text = "應付金額：";
+            totalResultLabel.AutoSize = true;
+            totalResultLabel.Location = new System.Drawing.Point(155, 450);
+            totalResultLabel.Text = "—";
+            // 
+            // Form1
+            // 
+            AutoScaleDimensions = new System.Drawing.SizeF(11F, 23F);
+            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            ClientSize = new System.Drawing.Size(500, 540);
+            Controls.Add(totalResultLabel);
+            Controls.Add(totalLabel);
+            Controls.Add(bindingFeeResultLabel);
+            Controls.Add(bindingFeeLabel);
+            Controls.Add(pagePriceResultLabel);
+            Controls.Add(pagePriceLabel);
+            Controls.Add(errorLabel);
+            Controls.Add(clearButton);
+            Controls.Add(calculateButton);
+            Controls.Add(bindingCheckBox);
+            Controls.Add(printTypeGroupBox);
+            Controls.Add(pageCountTextBox);
+            Controls.Add(pageCountLabel);
+            Name = "Form1";
+            Text = "列印店";
+            printTypeGroupBox.ResumeLayout(false);
+            printTypeGroupBox.PerformLayout();
+            ResumeLayout(false);
+            PerformLayout();
+        }
+
+        private System.Windows.Forms.Label pageCountLabel;
+        private System.Windows.Forms.TextBox pageCountTextBox;
+        private System.Windows.Forms.GroupBox printTypeGroupBox;
+        private System.Windows.Forms.RadioButton blackWhiteRadioButton;
+        private System.Windows.Forms.RadioButton colorRadioButton;
+        private System.Windows.Forms.CheckBox bindingCheckBox;
+        private System.Windows.Forms.Button calculateButton;
+        private System.Windows.Forms.Button clearButton;
+        private System.Windows.Forms.Label errorLabel;
+        private System.Windows.Forms.Label pagePriceLabel;
+        private System.Windows.Forms.Label bindingFeeLabel;
+        private System.Windows.Forms.Label totalLabel;
+        private System.Windows.Forms.Label pagePriceResultLabel;
+        private System.Windows.Forms.Label bindingFeeResultLabel;
+        private System.Windows.Forms.Label totalResultLabel;
+    }
+}
