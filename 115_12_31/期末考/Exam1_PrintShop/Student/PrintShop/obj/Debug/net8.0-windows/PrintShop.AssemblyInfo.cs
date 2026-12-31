@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PrintShop")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6b16a778065655fbfd1b8b162e4f68c8f850bbc9")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c86d73a98e676edb731de38e31d7174df3653bf8")]
 [assembly: System.Reflection.AssemblyProductAttribute("PrintShop")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PrintShop")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

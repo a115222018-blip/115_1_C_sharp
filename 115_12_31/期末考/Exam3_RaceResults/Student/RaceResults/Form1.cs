@@ -13,19 +13,19 @@ namespace RaceResults
             InitializeComponent();
         }
 
-        private readonly int[] results = new int[30];
+        private readonly int[] results = new int[30];//最多 30 筆有效成績
         private int count;
         private int invalidCount;
         private bool hasUnreadData;
 
-        private void openButton_Click(object sender, EventArgs e)
+        private void openButton_Click(object sender, EventArgs e)//開檔按鈕    
         {
-            if (openFileDialog.ShowDialog() != DialogResult.OK)
+            if (openFileDialog.ShowDialog() != DialogResult.OK)    
             {
                 return;
             }
 
-            int[] newResults = new int[results.Length];
+            int[] newResults = new int[results.Length];//暫存新讀取的成績
             int newCount = 0;
             int newInvalidCount = 0;
             bool newHasUnreadData = false;
@@ -33,8 +33,8 @@ namespace RaceResults
 
             try
             {
-                reader = File.OpenText(openFileDialog.FileName);
-                while (newCount < newResults.Length && !reader.EndOfStream)
+                reader = File.OpenText(openFileDialog.FileName);//開檔
+                while (newCount < newResults.Length && !reader.EndOfStream)//讀檔
                 {
                     string line = reader.ReadLine();
                     int seconds;
@@ -45,26 +45,26 @@ namespace RaceResults
                         && seconds <= 7200)
                     {
                         newResults[newCount] = seconds;
-                        newCount++;
+                        newCount++;//有效成績
                     }
                     else
                     {
-                        newInvalidCount++;
+                        newInvalidCount++;//無效成績
                     }
                 }
 
                 if (newCount == newResults.Length && !reader.EndOfStream)
                 {
-                    newHasUnreadData = true;
+                    newHasUnreadData = true;//檔案仍有未讀資料
                 }
 
                 reader.Close();
-                reader = null;
+                reader = null;//關檔
 
-                Array.Copy(newResults, results, newResults.Length);
+                Array.Copy(newResults, results, newResults.Length);//複製新讀取的成績到 results 陣列
                 count = newCount;
                 invalidCount = newInvalidCount;
-                hasUnreadData = newHasUnreadData;
+                hasUnreadData = newHasUnreadData;//更新成績統計資訊
                 ResetDisplay();
 
                 for (int i = 0; i < count; i++)
@@ -72,8 +72,8 @@ namespace RaceResults
                     resultsListBox.Items.Add(results[i]);
                 }
 
-                validCountLabel.Text = count.ToString();
-                invalidCountLabel.Text = invalidCount.ToString();
+                validCountLabel.Text = count.ToString();//顯示有效筆數
+                invalidCountLabel.Text = invalidCount.ToString();//顯示無效筆數
 
                 if (count == 0)
                 {
@@ -105,8 +105,8 @@ namespace RaceResults
                     }
                 }
 
-                fastestLabel.Text = fastest.ToString();
-                slowestLabel.Text = slowest.ToString();
+                fastestLabel.Text = fastest.ToString();//顯示最快與最慢完賽秒數
+                slowestLabel.Text = slowest.ToString();//顯示最快與最慢完賽秒數
                 averageLabel.Text = ((double)total / count).ToString("F2", CultureInfo.InvariantCulture);
                 qualifiedLabel.Text = qualified.ToString();
                 statusLabel.Text = hasUnreadData
@@ -122,7 +122,7 @@ namespace RaceResults
             }
         }
 
-        private void saveButton_Click(object sender, EventArgs e)
+        private void saveButton_Click(object sender, EventArgs e)//儲存報表按鈕
         {
             if (saveFileDialog.ShowDialog() != DialogResult.OK)
             {
@@ -156,7 +156,7 @@ namespace RaceResults
                     }
                 }
 
-                writer = File.CreateText(saveFileDialog.FileName);
+                writer = File.CreateText(saveFileDialog.FileName);//建立報表檔案
                 writer.WriteLine("校園路跑成績報表");
                 writer.WriteLine("有效筆數：" + count);
                 writer.WriteLine("無效筆數：" + invalidCount);
@@ -168,10 +168,10 @@ namespace RaceResults
                 writer.WriteLine();
                 writer.WriteLine("序號,完賽秒數,達標狀態");
 
-                for (int i = 0; i < count; i++)
+                for (int i = 0; i < count; i++)//寫入每筆成績的序號、完賽秒數與達標狀態
                 {
                     writer.WriteLine((i + 1) + "," + results[i] + "," +
-                        (results[i] <= 1800 ? "達標" : "未達標"));
+                        (results[i] <= 1800 ? "達標" : "未達標"));//寫入每筆成績的序號、完賽秒數與達標狀態
                 }
 
                 writer.Close();
@@ -186,7 +186,7 @@ namespace RaceResults
             }
         }
 
-        // 已提供，供讀取新檔案時重設畫面。
+       
         private void ResetDisplay()
         {
             resultsListBox.Items.Clear();
@@ -200,13 +200,12 @@ namespace RaceResults
             SetExportAvailable(false);
         }
 
-        // 已提供，供有效筆數改變後切換儲存按鈕的狀態。
+      
         private void SetExportAvailable(bool available)
         {
             saveButton.Enabled = available;
         }
 
-        // 已提供。讀寫途中發生例外時，可呼叫本方法收尾。
         private void CloseAfterError(IDisposable file)
         {
             if (file != null)
@@ -217,7 +216,7 @@ namespace RaceResults
                 }
                 catch (Exception)
                 {
-                    // 保留原本的讀寫錯誤，由呼叫端顯示。
+                    
                 }
             }
         }
